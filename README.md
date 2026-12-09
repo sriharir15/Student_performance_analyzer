@@ -27,3 +27,5 @@ The model learns that formula, so results do not show what affects real students
 ![Feature importance](feature_importance.png)
 ![Confusion matrix](confusion_matrix.png)
 ![Student clusters](clusters.png)
+
+Task link: https://www.freeinternships.in/ai-data-science-internship/free-ai-data-science-internship-student-performance-analyzer-ai-ss-010.php
