@@ -19,3 +19,11 @@ Charts, CSV files and report.txt are written to `outputs/`.
 ## Limitation
 The data is synthetic: the score is a formula of five features plus random noise.
 The model learns that formula, so results do not show what affects real students.
+
+## Sample Output
+
+![Performance distribution](distribution.png)
+![Feature correlation](correlation.png)
+![Feature importance](feature_importance.png)
+![Confusion matrix](confusion_matrix.png)
+![Student clusters](clusters.png)
