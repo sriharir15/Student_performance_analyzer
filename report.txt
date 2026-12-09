@@ -1,0 +1,38 @@
+STUDENT PERFORMANCE REPORT
+
+Students: 500
+Average score: 6.39
+category
+Low           29
+Average      253
+Good         166
+Excellent     52
+
+MODEL
+Best settings: {'max_depth': None, 'n_estimators': 100}
+Random Forest accuracy: 67.00%
+Logistic Regression accuracy: 81.00%
+Baseline (always the commonest class): 51.00%
+
+              precision    recall  f1-score   support
+
+         Low       0.75      0.50      0.60         6
+     Average       0.72      0.82      0.77        51
+        Good       0.57      0.48      0.52        33
+   Excellent       0.60      0.60      0.60        10
+
+    accuracy                           0.67       100
+   macro avg       0.66      0.60      0.62       100
+weighted avg       0.66      0.67      0.66       100
+
+CLUSTERS
+cluster                    1       2       3
+cgpa                    7.54    7.08    7.15
+attendance             78.78   79.38   81.97
+hours_studied           4.57    3.45    8.25
+study_hours_per_week   21.35   22.33   22.68
+projects_completed      1.41    6.83    4.91
+score                   5.77    6.23    6.99
+size                  150.00  160.00  190.00
+
+At-risk students: 83
